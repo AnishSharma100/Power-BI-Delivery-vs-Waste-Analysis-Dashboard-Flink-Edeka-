@@ -111,8 +111,3 @@ This project was built as part of my **interview portfolio** to demonstrate:
 **Anish Sharma**  
  Berlin, Germany  
  MBA&E – Global Procurement
-
- 
-- Automate data refresh using Power BI Service and scheduled pipelines  
-- Integrate external sales/forecasting data for predictive analysis  
-- Include cost-per-waste metrics for deeper financial impact tracking 
